@@ -1,0 +1,2 @@
+const E=[1,60,3600,86400,259200,604800,1209600,2592e3,7776e3,null],T=[1,5,15,60,300,900,3600,21600,86400,604800,null],C=["AES","AGPL","ANSI","BSD","COVID","CVE","CWE","ECMA","EPL","FIPS","GMT","GPL","GPT","IEC","IEEE","ISO","JPEG","LGPL","MPEG","MPL","PEP","RFC","SHA","SOC","SQL","SSH","TLS","USB","UTC","UTF","WCAG"];function a(S){return S.replace(/^(https:\/\/[a-z0-9-]+\.atlassian\.net)\/jira\/browse\//,"$1/browse/")}export{C as D,E as I,T as a,a as c};
+//# sourceMappingURL=issues-BDksEsDy.js.map

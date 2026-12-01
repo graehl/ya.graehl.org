@@ -1,0 +1,2 @@
+import{s as r,b as e,a,S as s}from"./chunk-IMKFNOWR-gl9l48DM.js";import{_ as i}from"./mermaid.core-jVnNLd9y.js";import"./chunk-XXDRQBXY-Dtvw9Lfg.js";import"./chunk-POPQ4Y6H-BKZxZfJf.js";import"./chunk-F27PBJKO-BF3RHVql.js";import"./base-WbNvRXUq.js";import"./react-runtime-D-UPQ57m.js";import"./public-shares-BAp4iPvv.js";var b={parser:a,get db(){return new s(2)},renderer:e,styles:r,init:i(t=>{t.state||(t.state={}),t.state.arrowMarkerAbsolute=t.arrowMarkerAbsolute},"init")};export{b as diagram};
+//# sourceMappingURL=stateDiagram-v2-MP3YSRHH-CGuYfrbC.js.map
