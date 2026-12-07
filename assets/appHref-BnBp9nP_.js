@@ -1,0 +1,2 @@
+function e(t){return t.replace(/\/+$/,"")}const i=!1;function o(t,n){const r=t.startsWith("/")?t:`/${t}`;return`${e(n)}${r}`}function c(t,n="/",r=i){if(!r)return o(t,n);const s=t.startsWith("/")?t:`/${t}`;return`${e(n)}/#${s}`}function u(t,n="/"){return`${e(n)}/${t.replace(/^\/+/,"")}`}function $(t,n,r="/"){const s=o(n,r);return t===s||t.startsWith(`${s}/`)}export{c as a,$ as i,u as t};
+//# sourceMappingURL=appHref-BnBp9nP_.js.map

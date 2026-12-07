@@ -1,0 +1,18 @@
+const n=`/*
+ * The leading slot stays its natural width and centered on the card; the
+ * title and metadata column takes the rest and may shrink, so a long title
+ * or metadata line never pushes the slot out on a narrow phone.
+ */
+.leading {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.main {
+  display: block;
+  flex: 1;
+  min-width: 0;
+}
+`;export{n as default};
+//# sourceMappingURL=SessionCardLeadingLayout.module-CqyBu_os.js.map
