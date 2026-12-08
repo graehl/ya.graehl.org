@@ -1,2 +1,0 @@
-import{r as o,j as u}from"./base-CbH-_2s2.js";import{c}from"./SourceRuntimeContext-Dm2djn_Y.js";const r=o.createContext({icon:null});function d({children:s}){var e;const{settings:t}=c(),i=o.useMemo(()=>{var n;return{icon:((n=t==null?void 0:t.hostIdentity)==null?void 0:n.icon)??null}},[(e=t==null?void 0:t.hostIdentity)==null?void 0:e.icon]);return u.jsx(r.Provider,{value:i,children:s})}function m(){return o.useContext(r)}export{d as H,m as u};
-//# sourceMappingURL=HostIdentityContext-B2Ujpilu.js.map
