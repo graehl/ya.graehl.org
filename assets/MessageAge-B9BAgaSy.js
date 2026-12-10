@@ -1,2 +1,0 @@
-import{ab as u,ac as A,j as i}from"./base-58uVLJrd.js";const d="_messageAge_14y3e_1",$={messageAge:d};function j({timestampMs:e,nowMs:g,className:o,prefix:t,suffix:n,formatLabel:s}){if(e==null)return null;const c=new Date(e),a=u(e,g),l=A(e),r=(s==null?void 0:s(a))??`${t?`${t} `:""}${a}${n?` ${n}`:""}`;return i.jsx("time",{className:o??$.messageAge,"data-message-age":!0,dateTime:c.toISOString(),title:l,children:r})}export{j as M};
-//# sourceMappingURL=MessageAge-B9BAgaSy.js.map
