@@ -1,0 +1,19 @@
+const n=`.toolName {
+  display: inline-flex;
+  align-items: baseline;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  color: var(--text-primary, #ccc);
+}
+
+.toolNameText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+`;export{n as default};
+//# sourceMappingURL=ToolLabel.module--xz0IZBI.js.map
