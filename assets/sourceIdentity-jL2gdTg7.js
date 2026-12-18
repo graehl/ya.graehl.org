@@ -1,2 +1,0 @@
-import{y as o,z as n,A as c,C as u}from"./base-CBHdFt4M.js";function a(e){return n(`server:${e}`)}function S(e){return e.serverInstanceId?a(e.serverInstanceId):o(e.id)}function m(e){return u(s(e))}function s(e){const r=e.trim();try{const t=new URL(r);return t.hash="",t.toString()}catch{return r}}function y(e){return n(`remote:${c(e)}`)}export{m as a,y as b,S as r};
-//# sourceMappingURL=sourceIdentity-jL2gdTg7.js.map

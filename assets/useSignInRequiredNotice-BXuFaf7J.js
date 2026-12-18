@@ -1,0 +1,2 @@
+import{u as s}from"./base-BAqNAuVH.js";import{d as t}from"./react-router-DPTXUm8W.js";function r(e){return{signInRequired:e}}function o(){const{t:e}=s(),n=t().state;switch(n==null?void 0:n.signInRequired){case"auth_failed":return e("hostOfflineMessageResumeRejected");case"resume_incompatible":return e("hostOfflineMessageResumeIncompatible");default:return null}}export{r as s,o as u};
+//# sourceMappingURL=useSignInRequiredNotice-BXuFaf7J.js.map
