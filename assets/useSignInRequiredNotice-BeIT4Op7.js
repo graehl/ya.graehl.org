@@ -1,2 +1,0 @@
-import{u as s,e as t}from"./base-I1Bfv736.js";function i(e){return{signInRequired:e}}function r(){const{t:e}=s(),n=t().state;switch(n==null?void 0:n.signInRequired){case"auth_failed":return e("hostOfflineMessageResumeRejected");case"resume_incompatible":return e("hostOfflineMessageResumeIncompatible");default:return null}}export{i as s,r as u};
-//# sourceMappingURL=useSignInRequiredNotice-BeIT4Op7.js.map
