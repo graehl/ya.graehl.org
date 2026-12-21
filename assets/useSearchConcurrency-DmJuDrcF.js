@@ -1,2 +1,0 @@
-import{b as n}from"./react-router-DPTXUm8W.js";import{n as o,U as s}from"./base-BAqNAuVH.js";const t=4,a=64,e=o(s.searchConcurrency,t,c=>{const r=Number(c);return Number.isInteger(r)&&r>=1&&r<=a?r:void 0});function E(){return{searchConcurrency:n.useSyncExternalStore(e.subscribe,e.read,e.read),setSearchConcurrency:e.set}}export{a as M,E as u};
-//# sourceMappingURL=useSearchConcurrency-DmJuDrcF.js.map
