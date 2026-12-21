@@ -1,0 +1,2 @@
+import"./react-router-DPTXUm8W.js";import{v as o,w as n,x as c,y as u}from"./base-DmXlTR0h.js";function a(e){return n(`server:${e}`)}function m(e){return e.serverInstanceId?a(e.serverInstanceId):o(e.id)}function y(e){return u(s(e))}function s(e){const r=e.trim();try{const t=new URL(r);return t.hash="",t.toString()}catch{return r}}function l(e){return n(`remote:${c(e)}`)}export{y as a,l as b,m as r};
+//# sourceMappingURL=sourceIdentity-B_d4sGJ4.js.map

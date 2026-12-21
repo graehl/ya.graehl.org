@@ -1,0 +1,70 @@
+const n=`/* Session-scoped images captured from tool results. Every image is its own
+   outline row so expansion never couples sibling results. */
+.root {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+}
+
+.rowHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 20px;
+  min-width: 0;
+  padding: 2px 4px;
+}
+
+.summary {
+  min-width: 0;
+}
+
+.row.rejected {
+  opacity: 0.8;
+}
+
+.preview {
+  display: grid;
+  place-items: center;
+  width: min(calc(100% - 4px), var(--tool-result-media-max-width));
+  max-height: min(60vh, 480px);
+  margin: 4px 0 8px 4px;
+  overflow: hidden;
+  aspect-ratio: var(--tool-result-media-aspect-ratio);
+  color: var(--text-muted, #888);
+  border: 1px solid var(--border-color, #333);
+  border-radius: var(--radius-md);
+  background: var(--bg-code, #1e1e1e);
+}
+
+.loading {
+  padding: 12px;
+}
+
+.error {
+  margin: 12px;
+}
+
+.imageButton {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.imageButton img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (width <= 600px) {
+  .rowHeader {
+    gap: 6px;
+  }
+}
+`;export{n as default};
+//# sourceMappingURL=ToolResultMediaRows.module-DliFucYw.js.map

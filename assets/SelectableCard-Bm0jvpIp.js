@@ -1,2 +1,0 @@
-import{j as n,_ as r}from"./base-DNUEZXiZ.js";const _="_card_gwqpk_1",p="_quiet_gwqpk_29",i="_accent_gwqpk_33",u="_compact_gwqpk_36",c={card:_,quiet:p,accent:i,compact:u};function m({selected:e,variant:t="default",size:s="default",className:o,...a}){return n.jsx(r,{...a,"aria-pressed":e??a["aria-pressed"],className:[c.card,t==="quiet"&&c.quiet,t==="accent"&&c.accent,s==="compact"&&c.compact,o].filter(Boolean).join(" ")})}export{m as S};
-//# sourceMappingURL=SelectableCard-Bm0jvpIp.js.map
