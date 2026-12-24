@@ -1,2 +1,0 @@
-import{j as u}from"./base-DObdwH_X.js";import{b as o}from"./react-router-DX7l1hg_.js";import{u as c}from"./useServerSettings-B7Lh8Aj3.js";const r=o.createContext({icon:null});function d({children:s}){var e;const{settings:t}=c(),i=o.useMemo(()=>{var n;return{icon:((n=t==null?void 0:t.hostIdentity)==null?void 0:n.icon)??null}},[(e=t==null?void 0:t.hostIdentity)==null?void 0:e.icon]);return u.jsx(r.Provider,{value:i,children:s})}function p(){return o.useContext(r)}export{d as H,p as u};
-//# sourceMappingURL=HostIdentityContext-BaKB6_9W.js.map
