@@ -1,0 +1,3 @@
+import{_ as e,l as o,G as n,d as i}from"./mermaid.core-Doxwge5S.js";import{p}from"./cynefin-OW5HDTMX-q3my8FPh.js";import"./base-D-Sr_yvk.js";import"./react-runtime-Bq2kI5mI.js";import"./react-router-DX7l1hg_.js";import"./public-shares-D3v4p9o6.js";var g={parse:e(async r=>{const a=await p("info",r);o.debug(a)},"parse")},d={version:"11.17.2"},v=e(()=>d.version,"getVersion"),m={getVersion:v},c=e((r,a,s)=>{o.debug(`rendering info diagram
+`+r);const t=n(a);i(t,100,400,!0),t.append("g").append("text").attr("x",100).attr("y",40).attr("class","version").attr("font-size",32).style("text-anchor","middle").text(`v${s}`)},"draw"),l={draw:c},S={parser:g,db:m,renderer:l};export{S as diagram};
+//# sourceMappingURL=infoDiagram-27XIBGKW-iiW0vmUH.js.map
