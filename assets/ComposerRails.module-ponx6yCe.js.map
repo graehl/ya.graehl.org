@@ -1,0 +1,1 @@
+{"version":3,"file":"ComposerRails.module-ponx6yCe.js","sources":["../../src/components/ComposerRails.module.css?raw"],"sourcesContent":["export default \".rails:not(:empty) {\\n  /* Clear the collapse handle once when either rail is visible. */\\n  margin-bottom: var(--space-3);\\n}\\n\""],"names":["ComposerRails_module"],"mappings":"AAAA,MAAAA,EAAe;AAAA;AAAA;AAAA;"}

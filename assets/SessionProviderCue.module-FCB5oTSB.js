@@ -1,0 +1,45 @@
+const n=`.root {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: var(--radius-full);
+}
+
+.claude {
+  background: var(--provider-claude);
+}
+
+.codex {
+  background: var(--provider-codex);
+}
+
+.antigravity {
+  background: var(--provider-gemini);
+}
+
+.grok {
+  background: var(--provider-grok);
+}
+
+.opencode {
+  background: var(--provider-opencode);
+}
+
+.pi {
+  background: var(--provider-pi);
+}
+`;export{n as default};
+//# sourceMappingURL=SessionProviderCue.module-FCB5oTSB.js.map

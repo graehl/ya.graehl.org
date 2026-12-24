@@ -1,0 +1,26 @@
+const n=`.setting[data-settings-item] {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-3);
+}
+
+.choiceHeading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  font-weight: 600;
+}
+
+.days {
+  width: 80px;
+  max-width: 100%;
+}
+
+.cacheStatus {
+  margin: var(--space-1) 0 0;
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+`;export{n as default};
+//# sourceMappingURL=StorageSettings.module-BPpzGhPN.js.map

@@ -1,0 +1,5 @@
+function l(t){return t.flatMap(o=>o.lines).join(`
+`)}function f(t){return t.length===0?null:t.map(o=>o.lines.filter(n=>n.startsWith(" ")||n.startsWith("+")).map(n=>n.slice(1)).join(`
+`)).join(`
+`)}function s(t){return t.closest("[data-source-preview-body], [data-modal-content]")??t}function u(t){const o=Math.max(0,t.scrollHeight-t.clientHeight);return o===0?0:Math.min(1,Math.max(0,t.scrollTop/o))}function h(t,o){const n=Math.max(0,t.scrollHeight-t.clientHeight);t.scrollTop=n*Math.min(1,Math.max(0,o))}function d(t){let o=0,n=0;for(const a of t)for(const e of a.lines)for(const c of e){const r=c.codePointAt(0);if(r!==void 0){if(r===0||r===65533)return{reason:"binary"};o+=1,(r<32&&r!==8&&r!==9&&r!==10&&r!==12&&r!==13&&r!==27||r===127)&&(n+=1)}}return n/Math.max(o,1)>.01?{reason:"binary"}:null}function g(t){return t<1024?`${t} B`:t<1024*1024?`${i(t/1024)} KB`:`${i(t/(1024*1024))} MB`}function i(t){return t>=10?t.toFixed(0):t.toFixed(1)}function x(t){return Array.from(t.querySelectorAll("[data-diff-hunk-header], .line-hunk"))}export{l as a,f as b,s as c,d,x as e,g as f,u as g,h as r};
+//# sourceMappingURL=gitDiffPreviewContent-BJO8ZIXt.js.map
