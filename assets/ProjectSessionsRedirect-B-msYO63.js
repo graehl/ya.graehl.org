@@ -1,0 +1,2 @@
+import{j as o}from"./base-DuQHFHRp.js";import{u as r}from"./useRemoteBasePath-C_NE3fH8.js";import{N as e}from"./react-router-DX7l1hg_.js";import"./react-runtime-Bq2kI5mI.js";import"./public-shares-D3v4p9o6.js";import"./RemoteConnectionContext-oQ3DwK8X.js";import"./sourceIdentity-Cj0BA57V.js";import"./remoteRoutePaths-BN2Ap0bO.js";function f(){const t=r();return o.jsx(e,{to:`${t}/sessions`,replace:!0})}export{f as ProjectSessionsRedirect};
+//# sourceMappingURL=ProjectSessionsRedirect-B-msYO63.js.map
