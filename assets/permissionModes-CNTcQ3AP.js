@@ -1,0 +1,2 @@
+const s=["default","acceptEdits","plan","bypassPermissions"],n="auto";function u(t){return t==="bypassPermissions"?"approve":"approve_accept_edits"}function i(t){return(t==null?void 0:t.supportsAutoMode)===!0}function c(t){const e=[...s];i(t==null?void 0:t.model)&&e.push(n);const o=t==null?void 0:t.currentMode;return o&&!e.includes(o)&&e.push(o),e}export{u as a,c as g};
+//# sourceMappingURL=permissionModes-CNTcQ3AP.js.map
