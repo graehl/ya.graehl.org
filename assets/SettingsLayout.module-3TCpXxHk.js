@@ -1,0 +1,116 @@
+const n=`.breadcrumb {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-1);
+  min-width: 0;
+  overflow: hidden;
+}
+.breadcrumb [data-session-title].breadcrumbRoot {
+  flex-shrink: 0;
+}
+
+.breadcrumbSep {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.breadcrumbCurrent {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-family: var(--font-title);
+  font-size: calc(0.95em - 1pt);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.breadcrumbDescription {
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  font-size: var(--font-size-sm);
+  font-weight: 400;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.categoryList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.categoryListShell {
+  padding-inline: 0.25rem;
+}
+/* The columns own scrolling. A gutter on their parent would put a dead
+   strip between the detail scrollbar and the window edge. */
+.wideScroll {
+  scrollbar-gutter: auto;
+}
+
+.twoColumn {
+  display: grid;
+  /* Center the rail and readable content, then let the scrollport span
+     the right margin too. */
+  grid-template-columns:
+    minmax(1rem, 1fr) max-content
+    minmax(0, var(--content-max-width)) minmax(1rem, 1fr);
+  /* One row that fills the page, so each column scrolls on its own: choosing
+     a category resets the detail pane without moving the category list. */
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+  padding-top: 1rem;
+  box-sizing: border-box;
+}
+.categoryNav,
+.contentPanel {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* Room for focus rings and selected borders the scrollport would clip. */
+  padding: 2px 2px 1rem;
+}
+.categoryNav {
+  grid-column: 2;
+  margin-inline-end: var(--space-4);
+  max-width: 18rem;
+}
+/* The rail sizes to its categories' max-content, and none are listed until
+   the principal resolves; reserve the loaded width meanwhile (category
+   descriptions fill the 18rem cap), or the search field above them
+   collapses to a small rounded square. */
+.categoryNav[data-categories-pending] {
+  width: 18rem;
+}
+
+/* The search field stays at the top of the rail while categories scroll
+   beneath it; the rail's padding would otherwise show rows above it. */
+.categoryNavSearch {
+  position: sticky;
+  top: -2px;
+  z-index: 1;
+  margin-top: -2px;
+  padding-top: 2px;
+  display: flow-root;
+  background: var(--bg-surface);
+}
+
+.twoColumn [data-settings-category-label] {
+  white-space: nowrap;
+}
+
+.contentPanel {
+  grid-column: 3 / -1;
+  min-width: 0;
+  padding-inline-end: calc(1rem + 2px);
+}
+.contentPanel > * {
+  max-width: calc(var(--content-max-width) - 4px);
+}
+.twoColumn [data-settings-category-chevron] {
+  display: none;
+}
+`;export{n as default};
+//# sourceMappingURL=SettingsLayout.module-3TCpXxHk.js.map

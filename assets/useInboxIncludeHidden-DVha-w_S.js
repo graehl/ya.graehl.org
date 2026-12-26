@@ -1,0 +1,2 @@
+import{b as t}from"./react-router-DX7l1hg_.js";import{n as u,p as s}from"./base-CpoxnkMD.js";const o=new Map;function a(n){let e=o.get(n);return e||(e=s(`yep-anywhere-inbox-include-hidden:${encodeURIComponent(n)}`,!1,r=>r==="true"?!0:r==="false"?!1:void 0),o.set(n,e)),e}function d(n){const e=t.useMemo(()=>a(n),[n]);return[t.useSyncExternalStore(e.subscribe,e.read,e.read),e.set]}function c(n){return d(n)}function f(){return c(u())}export{d as a,f as b,c as u};
+//# sourceMappingURL=useInboxIncludeHidden-DVha-w_S.js.map
