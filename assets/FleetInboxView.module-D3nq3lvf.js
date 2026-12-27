@@ -1,0 +1,34 @@
+const e=`/*
+ * Rows arrive, leave and change section above the reader all the time. Browser
+ * scroll anchoring would follow a moved row and drag the page along with it.
+ */
+.scroller {
+  overflow-anchor: none;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+/* The connection count keeps to the far edge, whatever wraps before it. */
+.summary {
+  display: inline-flex;
+  margin-left: auto;
+}
+
+.projects {
+  margin-bottom: var(--space-4);
+}
+
+/* Clip only sideways: the control trims its label to the letters' height. */
+.projectName {
+  max-width: 18ch;
+  overflow-x: clip;
+  text-overflow: ellipsis;
+}
+`;export{e as default};
+//# sourceMappingURL=FleetInboxView.module-D3nq3lvf.js.map

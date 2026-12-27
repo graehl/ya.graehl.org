@@ -1,2 +1,0 @@
-import{b as r}from"./react-router-C2r34zAP.js";import{p as t,U as a}from"./base-Aw5TVygu.js";const s=["working-tree","latest-commit"],e="working-tree";function c(o){return s.includes(o)?o:void 0}const n=t(a.sourceControlCleanLanding,e,c);n.set;function i(){return{sourceControlCleanLanding:r.useSyncExternalStore(n.subscribe,n.read,()=>e),setSourceControlCleanLanding:n.set}}export{i as u};
-//# sourceMappingURL=useSourceControlCleanLanding-q4wZ2LAJ.js.map
