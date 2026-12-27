@@ -1,0 +1,73 @@
+const n=`.parentBar {
+  position: relative;
+  z-index: 11;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 32px;
+  padding: var(--space-1) var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.parentLink,
+.parentOrigin {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  font-weight: 500;
+}
+
+.parentLink {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* An origin with no page to open. */
+.parentOrigin {
+  color: var(--text-primary);
+}
+
+.parentLabel {
+  flex-shrink: 0;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.parentTitle {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.parentLink:hover .parentTitle,
+.parentLink:focus-visible .parentTitle {
+  text-decoration: underline;
+}
+
+.parentBarStatus {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+@media (pointer: coarse) {
+  .parentLink {
+    min-height: 44px;
+  }
+}
+
+@media (width <= 600px) {
+  .parentBar {
+    padding-inline: var(--space-2);
+  }
+}
+`;export{n as default};
+//# sourceMappingURL=SessionParentBar.module-CUwErSnx.js.map

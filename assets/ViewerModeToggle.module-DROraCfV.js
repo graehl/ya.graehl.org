@@ -1,0 +1,80 @@
+const n=`.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  box-sizing: border-box;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  cursor: pointer;
+  text-decoration: none;
+}
+.toggle.edit {
+  flex-basis: 32px;
+  width: 32px;
+  height: 32px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-muted);
+}
+.toggle.paused {
+  width: auto;
+  flex-basis: auto;
+  gap: var(--space-1);
+  padding-inline: var(--space-2);
+}
+.hint,
+.shortHint {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+.shortHint {
+  display: none;
+}
+@media (width <= 600px) {
+  .toggle.paused {
+    gap: 0;
+    padding-inline: var(--space-1);
+  }
+  .hint {
+    display: none;
+  }
+  .shortHint {
+    display: inline;
+    font-size: var(--font-size-xs);
+  }
+}
+.toggle.edit:not([aria-pressed="true"]):hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+.toggle[aria-pressed="true"] {
+  color: var(--accent-contrast);
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.toggle[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: wait;
+}
+.toggle:focus-visible {
+  outline: 2px solid var(--focus-border);
+  outline-offset: 2px;
+}
+.label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+`;export{n as default};
+//# sourceMappingURL=ViewerModeToggle.module-DROraCfV.js.map

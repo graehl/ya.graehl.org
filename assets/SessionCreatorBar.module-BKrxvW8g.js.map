@@ -1,0 +1,1 @@
+{"version":3,"file":"SessionCreatorBar.module-BKrxvW8g.js","sources":["../../src/components/SessionCreatorBar.module.css?raw"],"sourcesContent":["export default \".peerIcon {\\n  flex-shrink: 0;\\n  line-height: 1;\\n}\\n\""],"names":["SessionCreatorBar_module"],"mappings":"AAAA,MAAAA,EAAe;AAAA;AAAA;AAAA;"}

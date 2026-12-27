@@ -1,0 +1,103 @@
+const n=`.root {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  min-height: 24px;
+  margin-top: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: var(--space-2);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.project {
+  min-width: 0;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.age {
+  flex-shrink: 0;
+}
+
+.runtime {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Scannable at a glance; a long server or title gives way to the age. */
+.peer {
+  min-width: 0;
+  max-width: 22ch;
+  flex-shrink: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.peerText {
+  overflow: hidden;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.labels {
+  display: flex;
+  align-items: center;
+  flex-shrink: 1;
+  min-width: 0;
+  gap: var(--space-1);
+  overflow: hidden;
+}
+
+.label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.activity {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.model {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 48%;
+  min-width: 0;
+}
+
+.fullModel {
+  display: flex;
+  min-width: 0;
+}
+
+.shortModel {
+  display: none;
+  min-width: 0;
+}
+
+@media (width <= 600px) {
+  .fullModel {
+    display: none;
+  }
+
+  .shortModel {
+    display: flex;
+  }
+}
+`;export{n as default};
+//# sourceMappingURL=InboxSessionMetadata.module-CgwlZ9cn.js.map
