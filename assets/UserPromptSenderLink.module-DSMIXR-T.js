@@ -1,0 +1,55 @@
+const n=`.senderLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: fit-content;
+  max-width: 100%;
+  min-height: 24px;
+  /* Sit within the 1rem gap the bubble leaves before the next message. */
+  margin-block: -0.875rem 0.75rem;
+  padding-inline: var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  text-decoration: none;
+}
+
+.label {
+  flex-shrink: 0;
+}
+
+.title {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-secondary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.senderLink:hover .title,
+.senderLink:focus-visible .title {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+@media (pointer: coarse) {
+  .senderLink {
+    min-height: 36px;
+    margin-block-end: var(--space-1);
+  }
+}
+
+/* Named inside a message: it keeps the weight and size of the text around it. */
+.namedSession {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--text-dimmed);
+  text-underline-offset: 0.2em;
+}
+
+.namedSession:hover,
+.namedSession:focus-visible {
+  color: var(--link-color);
+  text-decoration-color: currentColor;
+}
+`;export{n as default};
+//# sourceMappingURL=UserPromptSenderLink.module-DSMIXR-T.js.map
