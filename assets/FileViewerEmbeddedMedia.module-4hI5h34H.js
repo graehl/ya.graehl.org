@@ -1,0 +1,57 @@
+const n=`.pdf {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: min(68vh, 720px);
+  border: 0;
+}
+
+:global([data-file-viewer-fullscreen]) .pdf {
+  height: calc(100dvh - 50px);
+}
+
+.openPdf {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  text-align: center;
+}
+
+.media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.media audio {
+  width: 100%;
+  max-width: 40rem;
+}
+
+/* A grid, so the viewer's own 100% height resolves against the minimum. */
+.video {
+  display: grid;
+  height: 100%;
+  min-height: min(68dvh, 720px);
+}
+
+:global([data-file-viewer-fullscreen]) .video {
+  height: calc(100dvh - 50px);
+}
+
+.font {
+  padding: 1rem;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.font p {
+  margin: 0 0 0.75rem;
+  line-height: 1.25;
+}
+
+.font .glyphs {
+  font-size: 24px;
+}
+`;export{n as default};
+//# sourceMappingURL=FileViewerEmbeddedMedia.module-4hI5h34H.js.map
