@@ -1,2 +1,0 @@
-import{j as e}from"./base-aOOpvPuq.js";import{g as r}from"./remoteRoutePaths-D06W1U6v.js";import{d as a,N as i}from"./react-router-C2r34zAP.js";import"./react-runtime-BiQW6EWY.js";import"./i18n-en-D3COwwxb.js";import"./public-shares-C4rkclel.js";import"./zod-BzcWTNnV.js";function R(){const t=a(),o=r(t);return e.jsx(i,{to:o??"/projects",replace:!0})}export{R as LegacyRelayRouteRedirect};
-//# sourceMappingURL=LegacyRelayRouteRedirect-ky9qFjwm.js.map
